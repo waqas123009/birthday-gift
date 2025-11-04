@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Nasreen Yousuf Shaikh</title>
+
+  <!-- Handwriting heading font (Google Fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+
+  <!-- Direct‑download links to the CSS files -->
+  <!-- Use relative paths so the site works on any static host -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Confetti canvas overlays full viewport -->
+  <canvas id="confettiCanvas" class="confetti" aria-hidden="true"></canvas>
+
+  <!-- Romantic background music (plays after user interaction) -->
+  <!-- Direct‑download link to the background audio -->
+  <audio id="bgAudio" src="assets/audio/happy-birthday.mp3" loop></audio>
+
+  <!-- Floating hearts for a romantic feel -->
+  <div class="hearts">
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+    <div class="heart"></div>
+  </div>
+
+  <div class="page-wrap">
+    <main class="stage" role="main" aria-labelledby="hero-title">
+      <section id="heroCard" class="hero-card" role="region" aria-label="Birthday hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <h1 id="hero-title" class="hero-title">Happy Birthday</h1>
+            <h2 class="hero-name">Nasreen Yousuf Shaikh</h2>
+            <p class="hero-sub">Wishing you a day full of laughter, love, and spicy surprises.</p>
+          </div>
+          <div class="hero-actions">
+            <button id="openGift" class="btn btn-primary" aria-label="Open Gift">Open Gift</button>
+          </div>
+        </div>
+      </section>
+
+      <div id="curtainLeft" class="curtain curtain-left" aria-hidden="true"></div>
+      <div id="curtainRight" class="curtain curtain-right" aria-hidden="true"></div>
+
+      <section id="reveal" class="reveal" aria-hidden="true">
+        <div class="reveal-inner" role="dialog" aria-modal="true" aria-label="Birthday reveal">
+          <div class="reveal-content">
+      <!-- Direct‑download link to the image -->
+  <img id="friendImg" src="assets/images/nasreen-cake.png" width="200px" height="200px" alt="Nasreen with birthday cake" />
+            <div class="message">
+              <h2 class="handwriting">Happy Birthday, Nasreen Yousuf Shaikh</h2>
+              <div id="slidingMessage" class="sliding-message"></div>
+            </div>
+          </div>
+
+          <div class="reveal-actions">
+            <button id="closeBtn" class="btn btn-ghost" aria-label="Close">Close</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Direct‑download link to the JavaScript file -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>
